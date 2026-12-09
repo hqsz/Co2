@@ -11,7 +11,7 @@ Check the diff against the base branch and remove AI-generated slop introduced i
 
 - Extra comments that are unnecessary or inconsistent with local style
 - Defensive checks or try/catch blocks that are abnormal for trusted code paths
-- Other patterns inconsistent with the file and surrounding codebase
+- Other patterns inconsistent with the file and surrounding codebase, unless the user's instructions say otherwise
 - Declarations, arguments, return values or fields nothing use or needs, including leftovers of the old folw
 - Layers with a singler caller, and generalization nothing needs yet
 - Redudant fetches or calls
